@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Ziad Adel Khalifa - AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C18"/>
+      <stop offset="55%" stop-color="#0E1B33"/>
+      <stop offset="100%" stop-color="#0A2540"/>
+    </linearGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="edgeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="glowRight" cx="78%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070C18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowLeft" cx="14%" cy="18%" r="30%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070C18" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="rounded">
+      <rect x="1" y="1" width="1198" height="278" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.5px; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 600; fill: url(#accentText); }
+    .badge-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 600; fill: #CBD5E1; }
+    .pill-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #38BDF8; letter-spacing: 0.8px; }
+    .node-lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #E2E8F0; text-anchor: middle; }
+    .flow { stroke-dasharray: 6 6; animation: dash 2.4s linear infinite; }
+    .pulse { animation: pulseRing 3s ease-in-out infinite; transform-origin: 965px 140px; }
+    @keyframes dash { to { stroke-dashoffset: -24; } }
+    @keyframes pulseRing {
+      0%, 100% { opacity: 0.25; transform: scale(1); }
+      50% { opacity: 0.65; transform: scale(1.06); }
+    }
+  </style>
+
+  <!-- Base Card -->
+  <g clip-path="url(#rounded)">
+    <rect x="0" y="0" width="1200" height="280" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="280" fill="url(#grid)"/>
+    <rect x="0" y="0" width="1200" height="280" fill="url(#glowRight)"/>
+    <rect x="0" y="0" width="1200" height="280" fill="url(#glowLeft)"/>
+    <!-- Top Accent Line -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#edgeLine)"/>
+  </g>
+
+  <!-- Subtle Outer Border -->
+  <rect x="1" y="1" width="1198" height="278" rx="18" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <!-- Left Content -->
+  <!-- Status Pill -->
+  <rect x="56" y="42" width="236" height="28" rx="14" fill="#0F2544" stroke="#1E4B7A" stroke-width="1"/>
+  <circle cx="74" cy="56" r="4.5" fill="#34D399"/>
+  <text x="88" y="60" class="pill-txt">AI ENGINEER · GIZA, EGYPT</text>
+
+  <!-- Main Name -->
+  <text x="56" y="124" font-size="46" class="title">Ziad Adel Khalifa</text>
+
+  <!-- Subtitle -->
+  <text x="56" y="162" font-size="20" class="subtitle">Generative AI  ·  Multi-Agent Systems  ·  Computer Vision</text>
+
+  <!-- Accent Divider -->
+  <rect x="56" y="182" width="560" height="1.5" fill="url(#edgeLine)" opacity="0.7"/>
+
+  <!-- Capability Pills -->
+  <g transform="translate(56, 204)">
+    <rect x="0" y="0" width="152" height="30" rx="8" fill="#0F1F3A" stroke="#1E3A5F"/>
+    <text x="76" y="19" text-anchor="middle" class="badge-txt">Google ADK &amp; MCP</text>
+
+    <rect x="164" y="0" width="156" height="30" rx="8" fill="#0F1F3A" stroke="#1E3A5F"/>
+    <text x="242" y="19" text-anchor="middle" class="badge-txt">FastAPI + Qdrant</text>
+
+    <rect x="332" y="0" width="122" height="30" rx="8" fill="#0F1F3A" stroke="#1E3A5F"/>
+    <text x="393" y="19" text-anchor="middle" class="badge-txt">Pydantic AI</text>
+
+    <rect x="466" y="0" width="144" height="30" rx="8" fill="#0F1F3A" stroke="#1E3A5F"/>
+    <text x="538" y="19" text-anchor="middle" class="badge-txt">YOLOv8 &amp; VLMs</text>
+  </g>
+
+  <!-- Right Side: Multi-Agent Constellation Graphic -->
+  <g>
+    <!-- Concentric Orbital Rings -->
+    <circle cx="965" cy="140" r="102" fill="none" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="965" cy="140" r="64" fill="none" stroke="#60A5FA" stroke-opacity="0.22" stroke-width="1.2" class="pulse"/>
+
+    <!-- Animated Data Flow Connections -->
+    <line x1="965" y1="140" x2="862" y2="74" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.6" class="flow"/>
+    <line x1="965" y1="140" x2="1082" y2="76" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1.6" class="flow"/>
+    <line x1="965" y1="140" x2="862" y2="208" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.6" class="flow"/>
+    <line x1="965" y1="140" x2="1082" y2="206" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.6" class="flow"/>
+
+    <!-- Central Orchestrator Hub -->
+    <circle cx="965" cy="140" r="34" fill="#0B1B34" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="965" cy="140" r="24" fill="#112A4E" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="965" y="137" class="node-lbl" fill="#38BDF8">MULTI</text>
+    <text x="965" y="151" class="node-lbl" fill="#F8FAFC">AGENT</text>
+
+    <!-- Satellite Node 1: RAG -->
+    <rect x="814" y="54" width="96" height="36" rx="10" fill="#0D1E38" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="862" y="76" class="node-lbl">RAG · Qdrant</text>
+
+    <!-- Satellite Node 2: MCP -->
+    <rect x="1034" y="56" width="96" height="36" rx="10" fill="#0D1E38" stroke="#818CF8" stroke-width="1.2"/>
+    <text x="1082" y="78" class="node-lbl">MCP · Tools</text>
+
+    <!-- Satellite Node 3: Guardrails -->
+    <rect x="810" y="190" width="104" height="36" rx="10" fill="#0D1E38" stroke="#34D399" stroke-width="1.2"/>
+    <text x="862" y="212" class="node-lbl">Guardrails</text>
+
+    <!-- Satellite Node 4: Vision/VLMs -->
+    <rect x="1032" y="188" width="100" height="36" rx="10" fill="#0D1E38" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="1082" y="210" class="node-lbl">CV · VLMs</text>
+  </g>
+</svg>
